@@ -1,0 +1,4 @@
+Frequency
+Intensity 
+Isomer 
+etc...
