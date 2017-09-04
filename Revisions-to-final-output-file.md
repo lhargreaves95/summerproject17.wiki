@@ -12,7 +12,7 @@ Three lines in HITRAN came from hyperfine structure:
 
 
 
-These were added to the final file manually 
+These were added to the final file manually<sup>*</sup>
 
 ## Rigorous quantum number J" = 0
 
@@ -25,11 +25,11 @@ Three lines had J"=0
     
     231    2.971726 1.156E-25 2.583E-06.14770.573 1411.41340.780.000000        0 2 0 0        0 2 0 0                    R  0e     675550 8 3 2 1 1 0    18.0    6.0
 
-These were added to the final file manually
+These were added to the final file manually<sup>*</sup>
 
 ## Parity 
 
-There were lines in HITRAN which had did not have a defined parity of the lower state. In all cases these lines had l<sub>z</sub> = 0, therefore had a lower parity 'e'. Lines where then given a lower parity of e. 
+There were lines in HITRAN which had did not have a defined parity of the lower state. In all cases these lines had l<sub>z</sub> = 0, therefore had a lower parity 'e'. Lines were then given a lower parity of e and subsequently matched . 
 
 ## Other manual additions 
 ### Intensity 
@@ -63,3 +63,6 @@ Three lines had a frequency which was below the lowest frequency considered for 
     231    0.089840 1.577E-26 1.650E-10.13260.855  729.71560.750.000000        0 1 1 0        0 1 1 0                    Q  3e     685550 7 3 2 1 1 0    42.0   42.0
 
 These lines were added to the final file manually 
+
+#### Notes
+<sup>*</sup> Some lines of hyperfine and J"=0 were matched using the programme. Unmatched lines were added manually.
