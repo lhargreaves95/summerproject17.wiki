@@ -29,4 +29,24 @@ These were added to the final file manually
 
 ## Parity 
 
+There were lines in HITRAN which had did not have a defined parity of the lower state. In all cases these lines had l<sub>z</sub> = 0, therefore had a lower parity 'e'. Lines where then given a lower parity of e. 
+
 ## Other manual additions 
+### Intensity 
+
+Seven lines in HITRAN have intensity which were below the cutoff (intensity cutoff applied to ExoMol lines). These can be found below and occurred for lines of high J". 
+    231   18.539642 5.767E-31 6.823E-06.05190.150 4461.94930.790.000000        0 1 1 0        0 1 1 0                    Q 50e     561220 7 3 2 1 1 0   606.0  606.0
+
+    231  513.902025 7.018E-32 2.285E-03.05190.150 5206.95300.790.000000        0 3 1 0        0 2 2 0                    P 50e     431220 3 2 2 1 1 0   594.0  606.0
+
+    231  518.089554 1.642E-31 2.700E-03.05190.150 5059.26510.790.000000        0 3 1 0        0 2 2 0                    P 49e     431220 3 2 2 1 1 0   582.0  594.0
+
+    231  522.248204 3.790E-31 3.193E-03.05190.150 4914.47500.790.000000        0 3 1 0        0 2 2 0                    P 48e     431220 3 2 2 1 1 0   570.0  582.0
+
+    231  806.379964 7.122E-31 1.290E-02.05190.150 4914.47500.790.000000        0 3 1 0        0 2 2 0                    R 48e     431220 3 2 2 1 1 0   594.0  582.0
+
+    231  807.955624 3.155E-31 1.136E-02.05190.150 5059.26510.790.000000        0 3 1 0        0 2 2 0                    R 49e     431220 3 2 2 1 1 0   606.0  594.0
+
+    231  809.495484 1.379E-31 1.002E-02.05190.150 5206.95300.790.000000        0 3 1 0        0 2 2 0                    R 50e     431220 3 2 2 1 1 0   618.0  606.0
+
+These lines were added to the final file manually 
