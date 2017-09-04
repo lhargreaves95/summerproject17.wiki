@@ -36,3 +36,4 @@ These were applied to the ExoMol lines either in the input file or using code in
    - Check non-rigorous quantum numbers (v<sub>1</sub>,v<sub>2</sub>,l<sub>z</sub>,v<sub>3</sub>)
 3. Check how many lines in HITRAN are un-matched when the above criteria fails 
 4. Revise selection criteria 
+5. Check if matched lines intensity and lower energy level
