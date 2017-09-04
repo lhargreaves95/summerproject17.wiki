@@ -35,6 +35,7 @@ There were lines in HITRAN which had did not have a defined parity of the lower 
 ### Intensity 
 
 Seven lines in HITRAN have intensity which were below the cutoff (intensity cutoff applied to ExoMol lines). These can be found below and occurred for lines of high J". 
+    
     231   18.539642 5.767E-31 6.823E-06.05190.150 4461.94930.790.000000        0 1 1 0        0 1 1 0                    Q 50e     561220 7 3 2 1 1 0   606.0  606.0
 
     231  513.902025 7.018E-32 2.285E-03.05190.150 5206.95300.790.000000        0 3 1 0        0 2 2 0                    P 50e     431220 3 2 2 1 1 0   594.0  606.0
@@ -48,5 +49,17 @@ Seven lines in HITRAN have intensity which were below the cutoff (intensity cuto
     231  807.955624 3.155E-31 1.136E-02.05190.150 5059.26510.790.000000        0 3 1 0        0 2 2 0                    R 49e     431220 3 2 2 1 1 0   606.0  594.0
 
     231  809.495484 1.379E-31 1.002E-02.05190.150 5206.95300.790.000000        0 3 1 0        0 2 2 0                    R 50e     431220 3 2 2 1 1 0   618.0  606.0
+
+These lines were added to the final file manually 
+
+### Low frequency
+
+Three lines had a frequency which was below the lowest frequency considered for ExoMol
+
+    231    0.014975 1.211E-27 4.585E-12.14770.573  714.93560.780.000000        0 1 1 0        0 1 1 0                    Q  1e     685550 7 3 2 1 1 0    18.0   18.0
+
+    231    0.044923 5.881E-27 4.125E-11.13960.724  720.84770.760.000000        0 1 1 0        0 1 1 0                    Q  2e     685550 7 3 2 1 1 0    30.0   30.0
+
+    231    0.089840 1.577E-26 1.650E-10.13260.855  729.71560.750.000000        0 1 1 0        0 1 1 0                    Q  3e     685550 7 3 2 1 1 0    42.0   42.0
 
 These lines were added to the final file manually 
