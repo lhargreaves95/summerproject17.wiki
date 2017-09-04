@@ -7,12 +7,14 @@ Isomer 0 (H-C-N)
 
 ## Data source
 Accessed w/b 03/07/17
-(HITRAN)[http://hitran.org/results/59ad163d.par] 
-(ExoMol)[http://exomol.com/data/molecules/HCN/1H-12C-14N/Harris/]
+
+[HITRAN](http://hitran.org/results/59ad163d.par)
+
+[ExoMol](http://exomol.com/data/molecules/HCN/1H-12C-14N/Harris/)
 
 ## Methodology 
 
-1. Use ExoCross to convert ExoMol data into a useable line list similar to that of HITRAN (see (ExoCross)[]for input file)
+1. Use ExoCross to convert ExoMol data into a useable line list similar to that of HITRAN (see [ExoCross]())for input file)
 2. Match lines based on the following parameters:
     i.
 
