@@ -25,6 +25,8 @@ Three lines had J"=0
     
     231    2.971726 1.156E-25 2.583E-06.14770.573 1411.41340.780.000000        0 2 0 0        0 2 0 0                    R  0e     675550 8 3 2 1 1 0    18.0    6.0
 
+These were added to the final file manually
+
 ## Parity 
 
 ## Other manual additions 
