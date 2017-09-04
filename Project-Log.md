@@ -14,6 +14,11 @@ Accessed w/b 03/07/17
 
 [ExoMol](http://exomol.com/data/molecules/HCN/1H-12C-14N/Harris/)
 
+## Parameters 
+* Intensity cut off at 10<sup>-31</sup>cm<sup>-1</sup>/(molec·cm<sup>-2</sup>)
+* Frequency 0-4001 cm<sup>-1</sup>
+
+
 ## Methodology 
 
 1. Use ExoCross to convert ExoMol data into a useable line list similar to that of HITRAN (see [ExoCross](https://github.com/lhargreaves95/ExoMol/wiki/ExoCross))for input file)
