@@ -18,7 +18,7 @@ Accessed w/b 03/07/17
 
 1. Use ExoCross to convert ExoMol data into a useable line list similar to that of HITRAN (see [ExoCross]())for input file)
 2. Match lines based on the following parameters:
-    i. Check rigorous quantum numbers J' and J"
-    ii. 
+   i. Check rigorous quantum numbers J' and J"
+   ii. 
 
 
