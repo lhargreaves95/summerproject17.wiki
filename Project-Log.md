@@ -1,5 +1,9 @@
 This page holds details on the sources of data and a record of the project.
 
+The aim of this project is to compile a HCN line list of HITRAN and ExoMol data. The output file should 
+* Have all HITRAN lines 
+* Replace ExoMol lines when there is a HITRAN line available
+
 ## Molecule
 H<sup>12</sup>C<sup>14</sup>N 
 
@@ -14,10 +18,11 @@ Accessed w/b 03/07/17
 
 [ExoMol](http://exomol.com/data/molecules/HCN/1H-12C-14N/Harris/)
 
-## Parameters 
+## Parameters (applied to ExoMol lines)
 * Intensity cut off at 10<sup>-31</sup>cm<sup>-1</sup>/(molec·cm<sup>-2</sup>)
 * Frequency 0-4001 cm<sup>-1</sup>
-
+* Error Codes 2,5,0,0,0,0
+* References 10,4,0,0,0,0 
 
 ## Methodology 
 
