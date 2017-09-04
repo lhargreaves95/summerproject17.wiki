@@ -8,7 +8,7 @@ This wiki contains:
 * Revisions to final file 
 
 Input files can be found here
-    - (ExoMol)[]
-    - (HITRAN)[]
+    * [ExoMol]()
+    * [HITRAN]()
 
 Final output file can be found [here]()
