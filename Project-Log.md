@@ -3,7 +3,7 @@ This page holds details on the sources of data and a record of the project.
 ## Molecule
 H<sup>12</sup>C<sup>14</sup>N 
 
-abundance: 0.9851
+Abundance: 0.9851
 
 Isomer 0 (H-C-N)
 
