@@ -1,1 +1,0 @@
-Python default to HITRAN
