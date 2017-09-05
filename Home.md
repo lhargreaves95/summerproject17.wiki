@@ -19,7 +19,7 @@ The following programme contains code that matches HITRAN lines to an ExoMol lin
 
 Outputs:
 Complete line list with HITRAN and ExoMol lines 
-* List of Unmatched HITRAN lines
+* List of unmatched HITRAN lines
 * Files of matched HITRAN lines and ExoMol lines
 
 [exomol_to_hitran_final.py](summerproject17/exomol_to_hitran_final.py)
