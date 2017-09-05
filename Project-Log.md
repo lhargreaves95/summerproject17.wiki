@@ -31,7 +31,7 @@ These were applied to the ExoMol lines either in the input file or using code in
 
 ## Methodology 
 
-1. Use ExoCross to convert ExoMol data into a useable line list similar to that of HITRAN (see [ExoCross](https://github.com/lhargreaves95/ExoMol/wiki/ExoCross))for input file)
+1. Use ExoCross to convert ExoMol data into a useable line list similar to that of HITRAN (see [ExoCross](https://github.com/lhargreaves95/ExoMol/wiki/ExoCross) for input file)
 2. Match lines if following parameters matched:
    - Rigorous quantum numbers J' and J"
    - Parity of lower state (e/f)
