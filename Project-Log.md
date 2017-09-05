@@ -2,7 +2,7 @@ This page holds details on the sources of data and a record of the project.
 
 The aim of this project is to compile a HCN line list of HITRAN and ExoMol data. The output file should 
 * Have all HITRAN lines 
-* Replace ExoMol lines when there is a HITRAN line available
+* Replace ExoMol lines with HITRAN line when available
 
 ## Molecule
 H<sup>12</sup>C<sup>14</sup>N 
