@@ -18,7 +18,7 @@ Final output file can be found [here]()
 The following programme contains code that matches HITRAN lines to an ExoMol line list
 
 Outputs:
-Complete line list with HITRAN and ExoMol lines 
+*Complete line list with HITRAN and ExoMol lines 
 * List of unmatched HITRAN lines
 * Files of matched HITRAN lines and ExoMol lines
 
