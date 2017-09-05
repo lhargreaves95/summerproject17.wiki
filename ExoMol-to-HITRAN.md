@@ -5,4 +5,4 @@ This page contains information on how to convert lines from ExoMol to HITRAN for
 [The HITRAN 2004 molecular spectroscopic database](http://ac.els-cdn.com/S0022407305001081/1-s2.0-S0022407305001081-main.pdf?_tid=2f0e39fc-9180-11e7-8066-00000aab0f27&acdnat=1504536719_74696c6b1e1de3ad1ce311d36ae28bf6) *see tables 1 and 4*
 3. Update function `default_hitran` accordingly
 
-_[See exmol_to_hitran_final.py](), **section 2**_ 
+_See [exmol_to_hitran_final.py](summerproject17/exomol_to_hitran_final.py), **section 2**_ 
