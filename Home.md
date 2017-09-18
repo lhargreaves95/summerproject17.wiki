@@ -8,8 +8,8 @@ This wiki contains:
 * Revisions to final file 
 
 Input files can be found here
-* [ExoMol]()
-* [HITRAN]()
+* [ExoMol](summerproject17/new_exomol.txt)
+* [HITRAN](summerproject17/new_HITRAN.txt)
 
 Final output file can be found [here]()
 
