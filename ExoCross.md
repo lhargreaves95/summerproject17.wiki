@@ -2,6 +2,7 @@ This page contains information on the ExoCross input used to generate the ExoMol
 
 The input file can be found [here]()
 
+`
 (This is an input to convert exomol to HITRAN)
 (export OMP_NUM_THREADS=4 < command line)
 
@@ -43,4 +44,4 @@ output HCN_HITRAN_231_05
 
 States 1H-12C-14N__Harris_-1.states
 
-Transitions  1H-12C-14N__Harris.trans
+Transitions  1H-12C-14N__Harris.trans`
