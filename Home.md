@@ -11,7 +11,7 @@ Input files can be found here
 * [ExoMol](summerproject17/new_exomol.txt)
 * [HITRAN](summerproject17/new_HITRAN.txt)
 
-Final output file can be found [here](summerproject17/Final_Output)
+Final output file can be found [here](summerproject17/Final_Output/)
 
 **Useful programmes:**
 
